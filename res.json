@@ -1,0 +1,28 @@
+[
+  {
+    "amount": 12500.75,
+    "region": "North",
+    "sales_person_id": "SP102",
+    "customer_name": "Rahul Sharma",
+    "customer_phone": "9876543210",
+    "product_name": "Laptop",
+    "quantity": 1,
+    "payment_mode": "UPI",
+    "remarks": "First-time customer",
+    "sales_code": "SALE-NORTH-2026-FF2152",
+    "status": "CREATED"
+  },
+  {
+    "amount": 18999.0,
+    "region": "South",
+    "sales_person_id": "SP205",
+    "customer_name": "Anita Verma",
+    "customer_phone": "9123456780",
+    "product_name": "Smartphone",
+    "quantity": 1,
+    "payment_mode": "Card",
+    "remarks": "Repeat customer",
+    "sales_code": "SALE-SOUTH-2026-D9C2B2",
+    "status": "CREATED"
+  }
+]
